@@ -126,7 +126,13 @@ ruff check src tests
 +------------------------------------------------------------------------------------+
 ```
 
-*(Visual UI screenshots and system workflow previews will be linked here from the `/screenshots` folder).*
+![дашборд: перший екран](screenshots/02_dash1_overview.png)
+
+![документація API](screenshots/03_api_docs.png)
+
+![після дії (запуск / форма)](screenshots/02_dash1_action.png)
+
+Усі скріншоти (8): [screenshots/](screenshots/README.md)
 
 
 ---
