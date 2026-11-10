@@ -130,7 +130,7 @@ ruff check src tests
 
 ![документація API](screenshots/03_api_docs.png)
 
-![після дії (запуск / форма)](screenshots/02_dash1_action.png)
+![після дії: результат на екрані](screenshots/02_dash1_action.png)
 
 Усі скріншоти (8): [screenshots/](screenshots/README.md)
 
